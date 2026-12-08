@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <g stroke="#8A8F97" stroke-opacity="0.28">
+    <path d="M80 80h1440v740H80zM400 80v740M800 80v740M1200 80v740M80 265h1440M80 450h1440M80 635h1440"/>
+  </g>
+  <g stroke="#8A8F97" stroke-opacity="0.7" stroke-width="3">
+    <path d="M610 470 800 300l190 170M660 470v170h280V470M760 640v-110h80v110"/>
+  </g>
+  <g stroke="#8A8F97" stroke-opacity="0.4">
+    <path d="M240 300h240v180H240zM1120 300h240v180h-240z"/>
+  </g>
+  <text x="800" y="800" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" letter-spacing="6" fill="#8A8F97" fill-opacity="0.55">SCREENSHOT PLACEHOLDER — VIVEK TENT HOUSE</text>
+</svg>

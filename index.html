@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vk-theme')
+          var theme =
+            saved === 'dark' || saved === 'light'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark'
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B0D10" />
+    <title>Vivek Kumar — Java Full Stack Developer | VK.dev</title>
+    <meta
+      name="description"
+      content="Vivek Kumar is a Java Full Stack Developer focused on backend engineering, REST APIs, Spring Boot and React. Explore projects, experience and contact details."
+    />
+    <meta name="author" content="Vivek Kumar" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://vivek.brightkiln.in/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VK.dev" />
+    <meta
+      property="og:title"
+      content="Vivek Kumar — Java Full Stack Developer | VK.dev"
+    />
+    <meta
+      property="og:description"
+      content="Vivek Kumar is a Java Full Stack Developer focused on backend engineering, REST APIs, Spring Boot and React. Explore projects, experience and contact details."
+    />
+    <meta property="og:url" content="https://vivek.brightkiln.in/" />
+    <meta
+      property="og:image"
+      content="https://vivek.brightkiln.in/profile%20Images/proffessinal%20images.jpeg"
+    />
+    <meta property="og:image:width" content="1086" />
+    <meta property="og:image:height" content="1448" />
+    <meta
+      property="og:image:alt"
+      content="Professional portrait of Vivek Kumar"
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Vivek Kumar — Java Full Stack Developer | VK.dev"
+    />
+    <meta
+      name="twitter:description"
+      content="Vivek Kumar is a Java Full Stack Developer focused on backend engineering, REST APIs, Spring Boot and React."
+    />
+    <meta
+      name="twitter:image"
+      content="https://vivek.brightkiln.in/profile%20Images/proffessinal%20images.jpeg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Professional portrait of Vivek Kumar"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vivek Kumar",
+        "url": "https://vivek.brightkiln.in/",
+        "jobTitle": "Java Full Stack Developer",
+        "description": "Java Full Stack Developer focused on backend engineering, REST APIs, Spring Boot and React.",
+        "email": "mailto:kumarvivek26763@gmail.com",
+        "address": { "@type": "PostalAddress", "addressCountry": "IN" },
+        "sameAs": [
+          "https://github.com/kumarvivek26763",
+          "https://www.linkedin.com/in/vivek-kumar-633a5a35a/"
+        ],
+        "knowsAbout": [
+          "Java",
+          "Spring Boot",
+          "Hibernate",
+          "REST APIs",
+          "SQL",
+          "MySQL",
+          "React",
+          "JavaScript"
+        ]
+      }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      as="image"
+      href="/profile%20Images/proffessinal%20images.jpeg"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

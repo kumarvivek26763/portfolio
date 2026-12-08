@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <g stroke="#8A8F97" stroke-opacity="0.28">
+    <path d="M80 80h1440v740H80zM400 80v740M800 80v740M1200 80v740M80 265h1440M80 450h1440M80 635h1440"/>
+  </g>
+  <g stroke="#8A8F97" stroke-opacity="0.7" stroke-width="3">
+    <rect x="560" y="300" width="480" height="300"/>
+    <path d="m560 300 240 180 240-180M560 600l190-150M1040 600L850 450"/>
+  </g>
+  <g stroke="#8A8F97" stroke-opacity="0.45" stroke-width="8">
+    <path d="M300 690h180M420 690h180M1000 690h180M1120 690h180"/>
+  </g>
+  <text x="800" y="800" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" letter-spacing="6" fill="#8A8F97" fill-opacity="0.55">SCREENSHOT PLACEHOLDER — EMAIL TRIAGE</text>
+</svg>
