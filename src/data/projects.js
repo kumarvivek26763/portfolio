@@ -98,8 +98,9 @@ export const PROJECTS = [
     challenges: null,
     solutions: null,
     githubUrl: null,
-    liveUrl: null,
-    status: 'Hackathon project',
+    liveUrl:'https://smart-email-trai-age.vercel.app/',
+    status: 'Live demo available',
+   
   },
   {
     id: 'qr-generator',
